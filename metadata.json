@@ -1,0 +1,6 @@
+{
+  "name": "Neon Snake & Beats",
+  "description": "A combination of a Music Player and a Snake Game with a dark neon aesthetic. Play snake in the center while listening to AI generated tunes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
